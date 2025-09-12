@@ -1,0 +1,22 @@
+{
+  "name": "MeditateAI",
+  "version": "1.0.0",
+  "description": "A meditation AI web application",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently -n \"client,server\" \"npm run client\" \"npm run server\"",
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run dev",
+    "test:e2e": "playwright test",
+    "test:e2e:ci": "playwright test --reporter=line"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0"
+  }
+}
